@@ -1,0 +1,849 @@
+[2026/04/01-04:15:04.716] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.prediction]  - [ct: 0] ******************************************
+[2026/04/01-04:15:04.716] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.prediction]  - [ct: 0] ** Start train session s2
+[2026/04/01-04:15:04.716] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.prediction]  - [ct: 0] ******************************************
+[2026/04/01-04:15:04.718] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.splits] T-qmDIabyE - [ct: 2] Checking if splits are up to date. Policy: type=SPLIT_SINGLE_DATASET,split=RANDOM,splitBeforePrepare=true,ds=Social_Network_Ads_Data_set,sel=(method=head-s,records=100000),r=0.8,s=1337, instance id: 23199cc6c82e6cb350ffe00715f4266f-0
+[2026/04/01-04:15:04.719] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.ml.python] T-qmDIabyE - [ct: 3] Joining processing thread ...
+[2026/04/01-04:15:04.719] [MRT-14261] [INFO] [dku.analysis.ml.python]  - TrainAdditionalThread done
+[2026/04/01-04:15:04.719] [MRT-14260] [INFO] [dku.analysis.ml.python]  - Running a preprocessing set: pp1 in /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1
+[2026/04/01-04:15:04.723] [MRT-14260] [INFO] [com.dataiku.dss.shadelib.org.eclipse.jetty.util.ssl.SslContextFactory]  - x509=X509@6d1042c4(1,h=[localhost, dss-design-host-node-2ef6febb-space-23447efe-dku, dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local],a=[/127.0.0.1, /10.0.149.29],w=[]) for Server@5b1e5e7e[provider=null,keyStore=file:///data/dataiku/datadir/install-support/encrypted-rpc/certandkey.p12,trustStore=null]
+[2026/04/01-04:15:04.725] [MRT-14260] [INFO] [dku.block.link]  - Started a socket on port 34463
+[2026/04/01-04:15:04.725] [MRT-14260] [INFO] [com.dataiku.dip.analysis.ml.distributed.workers]  - New worker pool created: pool-hmiekwvccsqfnhjq
+[2026/04/01-04:15:04.725] [MRT-14260] [INFO] [dku.ml.kernel]  - Writing output of python-single-command-kernel to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/train.log
+[2026/04/01-04:15:04.726] [MRT-14260] [DEBUG] [dku.remoterun.registry]  - Registering container execution doctor-preprocessing-9nevocd of type DOCTOR_PYTHON
+[2026/04/01-04:15:04.726] [MRT-14260] [INFO] [dip.tickets]  - Creating API ticket for analysis-ml-CARPURCHASEPREDICTION-9nevOCd on behalf of janhavirewatkar27@gmail.com id=analysis-ml-CARPURCHASEPREDICTION-9nevOCd_7NHCIAch3M29
+[2026/04/01-04:15:04.726] [MRT-14260] [INFO] [dku.containerexec.imageshelper]  - Finding out which image to use for requestedBase=dss-gis-alma9-exec-base-14.4.3:1.0.78 envLang=PYTHON envName=null envVersion=null
+[2026/04/01-04:15:04.727] [MRT-14260] [INFO] [dku.containerexec.imageshelper]  - No env, using base
+[2026/04/01-04:15:04.729] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Trying to create pod dataiku-exec-doctor-preprocessing-9nevocd, try=1 previousTransientErrors=0 previousQuotaErrors=0 timeSinceStartMS=0
+[2026/04/01-04:15:04.729] [MRT-14260] [DEBUG] [dku.containers.kubernetes]  - Pod creation command: kubectl --namespace space-23447efe-dku-compute create -f /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/secret.yaml -f /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/pod.yaml
+[2026/04/01-04:15:04.914] [Thread-12680] [DEBUG] [dku.utils]  - Process kubectl done (return code 0)
+[2026/04/01-04:15:04.915] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod was successfully created
+[2026/04/01-04:15:04.915] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Starting to wait for logs to be available
+[2026/04/01-04:15:04.915] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Getting pod
+[2026/04/01-04:15:04.989] [Thread-12683] [DEBUG] [dku.utils]  - Process kubectl done (return code 0)
+[2026/04/01-04:15:05.990] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod is now created, waiting for logs fetch to be successful
+[2026/04/01-04:15:05.990] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:06.072] [Thread-12686] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:06.072] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:06.072] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Waiting for logs, time elapsed: 82 milliseconds, status changed to: Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+
+[2026/04/01-04:15:06.073] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:07.073] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:07.179] [Thread-12689] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:07.180] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:07.180] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:08.180] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:08.261] [Thread-12692] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:08.262] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:08.262] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:09.262] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:09.368] [Thread-12695] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:09.369] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:09.369] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:10.369] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:10.454] [Thread-12698] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:10.454] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:10.454] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:11.455] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:11.543] [Thread-12701] [INFO] [dku.utils]  - Process kubectl completed, return code 1
+[2026/04/01-04:15:11.543] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Get logs failed
+[2026/04/01-04:15:11.544] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Pod has not started yet: 'Error from server (BadRequest): container "c" in pod "dataiku-exec-doctor-preprocessing-9nevocd" is waiting to start: ContainerCreating
+'
+[2026/04/01-04:15:12.544] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Calling logs on pods/dataiku-exec-doctor-preprocessing-9nevocd
+[2026/04/01-04:15:12.631] [Thread-12704] [DEBUG] [dku.utils]  - Process kubectl done (return code 0)
+[2026/04/01-04:15:12.631] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Getting logs succeeded, but checking that pod is indeed running
+[2026/04/01-04:15:12.708] [Thread-12707] [DEBUG] [dku.utils]  - Process kubectl done (return code 0)
+[2026/04/01-04:15:12.708] [MRT-14260] [INFO] [dku.process]  - Starting process (regular)
+[2026/04/01-04:15:12.711] [MRT-14260] [INFO] [dku.process]  - Process started with pid=350640
+[2026/04/01-04:15:12.711] [MRT-14260] [DEBUG] [dku.resourceusage]  - Reporting start of CRU:{"context":{"type":"ANALYSIS_ML_TRAIN","authIdentifier":"janhavirewatkar27@gmail.com","projectKey":"CARPURCHASEPREDICTION","analysisId":"46Eg8C6s","mlTaskId":"qmDIabyE","sessionId":"s2"},"type":"SINGLE_K8S_JOB","id":"SvuyaaMgpBpOdW9R","startTime":1775016904725,"singleK8SJob":{"k8sClusterId":"__builtin__","executionId":"doctor-preprocessing-9nevocd","cpuRequest":1.0,"cpuLimit":1.0,"memoryRequestMB":8192,"memoryLimitMB":8192,"containerConfigName":"vCPU-1-RAM-8GiB"}}
+[2026/04/01-04:15:12.712] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.ml.kernel]  - Waiting for K8S pod termination
+[2026/04/01-04:15:12.712] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:12.712] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:12.812] [Thread-12713] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:12.812] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:12.812] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026-04-01 04:15:13,210] [1/MainThread] [INFO] [root] Fetching job definition
+[2026-04-01 04:15:13,213] [1/MainThread] [DEBUG] [root] Creating HTTP session for internal RPC
+[2026-04-01 04:15:13,213] [1/MainThread] [DEBUG] [root] Verifying SSL calls: /home/dataiku/rpc_server_cert.pem
+[2026-04-01 04:15:13,215] [1/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (1): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:13,244] [1/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-execution HTTP/1.1" 200 None
+[2026-04-01 04:15:13,245] [1/MainThread] [INFO] [root] got exec: {"dssVersion": "14.4.3", "id": "doctor-preprocessing-9nevocd", "projectKey": "CARPURCHASEPREDICTION", "backendDipHomePath": "/data/dataiku/datadir", "contextPath": "/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE", "executionPath": "/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1", "resyncPythonCode": false, "type": "DOCTOR_PYTHON", "definition": null, "payload": null, "codeEnvs": [{"lang": "PYTHON", "version": "Latest"}], "envResource": null}
+[2026-04-01 04:15:13,245] [1/MainThread] [INFO] [root] Running with DSS code from image
+[2026-04-01 04:15:13,246] [1/MainThread] [INFO] [root] Training doctor model
+[2026-04-01 04:15:13,246] [1/MainThread] [INFO] [root] Fetching instance libraries
+[2026-04-01 04:15:13,252] [1/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 None
+[2026-04-01 04:15:13,272] [1/MainThread] [INFO] [root] Fetching project libraries
+[2026-04-01 04:15:13,278] [1/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 12288
+[2026-04-01 04:15:13,283] [1/MainThread] [DEBUG] [root] Adding /home/dataiku/lib/project/project-python-libs/CARPURCHASEPREDICTION/python to Pythonpath
+[2026-04-01 04:15:13,283] [1/MainThread] [INFO] [root] running on python 3.9.25 (main, Feb 25 2026, 00:00:00) 
+[GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]
+[2026-04-01 04:15:13,283] [1/MainThread] [INFO] [root] now using PYTHONPATH: /home/dataiku:/opt/dataiku/python:/home/dataiku/lib/instance:/home/dataiku/lib/project/project-python-libs/CARPURCHASEPREDICTION/python
+[2026-04-01 04:15:13,283] [1/MainThread] [INFO] [root] Running doctor server
+[2026-04-01 04:15:13,289] [1/MainThread] [INFO] [root] Running subprocess in PID 23
+[2026-04-01 04:15:13,290] [1/Thread-1] [INFO] [root] Start monitoring process 23
+[2026-04-01 04:15:14,436] [23/MainThread] [INFO] [root] Launching doctor command server
+[2026-04-01 04:15:14,492] [23/MainThread] [INFO] [dataiku.base.socket_block_link] cert found
+[2026-04-01 04:15:14,501] [23/MainThread] [INFO] [dataiku.base.socket_block_link] Connecting to dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local (10.0.149.29) at port 34463
+[2026/04/01-04:15:14.518] [MRT-14260] [INFO] [dku.link.secret_protected]  - Connected to kernel
+[2026-04-01 04:15:14,518] [23/MainThread] [INFO] [dataiku.base.socket_block_link] Connected to dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local (10.0.149.29) at port 34463
+[2026/04/01-04:15:14.521] [MRT-14260] [INFO] [dku.block.link.interaction]  - Execute link command respClazz=true respTypeToken=false respIsString=false is=false asyncInputStream=false os=false
+/opt/dataiku/python/dataiku/doctor/posttraining/features_distribution.py:18: DeprecationWarning: Please import `mquantiles` from the `scipy.stats.mstats` namespace; the `scipy.stats.mstats_basic` namespace is deprecated and will be removed in SciPy 2.0.0.
+  from scipy.stats.mstats_basic import mquantiles
+[2026-04-01 04:15:15,167] [23/MainThread] [INFO] [dataiku.doctor.server] Running analysis command: train_prediction_models_nosave
+[2026-04-01 04:15:15,167] [23/MainThread] [INFO] [dataiku.doctor.utils.gpu_execution] Not logging `nvidia-smi`: `useGPU` is False
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: DatasetSanityCheckDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_DATASET_SANITY_CHECKS
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: ClassifierAccuracyCheckDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_MODEL_CHECK
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: RegressionR2CheckDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_MODEL_CHECK
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: LeakageDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_LEAKAGE_DETECTION
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: TreeOverfitDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_TRAINING_OVERFIT
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: MLAssertionsDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_ML_ASSERTIONS
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: ModelCheckDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_MODEL_CHECK
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] enabling diagnostic callback: AbnormalPredictionsDetectionDiagnostic of type DiagnosticType.ML_DIAGNOSTICS_ABNORMAL_PREDICTIONS_DETECTION
+[2026-04-01 04:15:15,168] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] NaN support unavailable: incompatible algorithm KNN
+[2026-04-01 04:15:15,169] [23/MainThread] [INFO] [dataiku.doctor.commands] PPS is {'feature_selection_params': {'method': 'NONE', 'random_forest_params': {'n_trees': 30, 'depth': 10, 'n_features': 25}, 'lasso_params': {'alpha': [0.01, 0.1, 1.0, 10.0, 100.0], 'cross_validate': True}, 'pca_params': {'n_features': 25, 'variance_proportion': 0.9}, 'ica_params': {'n_components': 25, 'fun': 'logcosh'}, 'correlation_params': {'min_abs_correlation': 0.0, 'max_abs_correlation': 1.0, 'n_features': 25}, 'custom_params': {'code': '# type your code here'}}, 'preprocessingFitSampleRatio': 1.0, 'preprocessingFitSampleSeed': 1337, 'target_remapping': [{'sourceValue': '0', 'mappedValue': 0, 'sampleFreq': 257}, {'sourceValue': '1', 'mappedValue': 1, 'sampleFreq': 143}], 'skipPreprocessing': False, 'per_feature': {'Estimated Salary': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Purchased': {'generate_derivative': False, 'impute_constant_value': 0.0, 'keep_regular': False, 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'TARGET', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Age': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}}, 'reduce': {'enabled': False, 'kept_variance': 0.0}, 'feature_generation': {'pairwise_linear': {'behavior': 'DISABLED'}, 'polynomial_combinations': {'behavior': 'DISABLED'}, 'manual_interactions': {'interactions': []}, 'numericals_clustering': {'k': 0, 'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'categoricals_count_transformer': {'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'shifts': {}, 'windows': [], 'windows_rescale_numericals': False, 'windows_max_categories': 10}}
+[2026-04-01 04:15:15,169] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Loading train set
+[2026-04-01 04:15:15,169] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json'
+[2026-04-01 04:15:15,169] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,170] [23/MainThread] [DEBUG] [root] Creating HTTP session for internal RPC
+[2026-04-01 04:15:15,170] [23/MainThread] [DEBUG] [root] Verifying SSL calls: /home/dataiku/rpc_server_cert.pem
+[2026-04-01 04:15:15,172] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (1): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,190] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 490
+[2026-04-01 04:15:15,230] [23/MainThread] [INFO] [dataiku.doctor.utils] Training on platform: {"architecture": ["64bit", "ELF"], "libc": ["glibc", "2.34"], "machine": "x86_64", "kernelRelease": "6.12.73-95.123.amzn2023.x86_64", "kernelVersion": "#1 SMP PREEMPT_DYNAMIC Tue Feb 24 23:31:49 UTC 2026", "platform": "Linux-6.12.73-95.123.amzn2023.x86_64-x86_64-with-glibc2.34", "pythonCompiler": "GCC 11.5.0 20240719 (Red Hat 11.5.0-11)", "pythonImplementation": "CPython", "pythonVersion": "3.9.25", "system": "Linux"}
+[2026-04-01 04:15:15,230] [23/MainThread] [INFO] [dataiku.doctor.utils] Training on CPU: {"processor": "0", "vendor_id": "AuthenticAMD", "cpu family": "25", "model": "1", "model name": "AMD EPYC 7R13 Processor", "stepping": "1", "microcode": "0xa0011de", "cpu MHz": "3594.981", "cache size": "512 KB", "physical id": "0", "siblings": "8", "core id": "0", "cpu cores": "4", "apicid": "0", "initial apicid": "0", "fpu": "yes", "fpu_exception": "yes", "cpuid level": "16", "wp": "yes", "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch topoext ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 clzero xsaveerptr rdpru wbnoinvd arat npt nrip_save vaes vpclmulqdq rdpid", "bugs": "sysret_ss_attrs spectre_v1 spectre_v2 spec_store_bypass srso ibpb_no_ret tsa", "bogomips": "5300.00", "TLB size": "2560 4K pages", "clflush size": "64", "cache_alignment": "64", "address sizes": "48 bits physical, 48 bits virtual"}
+[2026-04-01 04:15:15,261] [23/MainThread] [INFO] [dataiku.doctor.utils] Training with main package versions: {"pandas": "2.2.3", "scikit-learn": "1.5.2", "scipy": "1.13.1", "lightgbm": "4.6.0", "flask": "2.2.5", "itsdangerous": "2.2.0", "jinja2": "3.1.6", "xgboost": "1.7.6", "werkzeug": "3.1.6", "statsmodels": "0.14.6", "pillow": "11.3.0", "markupsafe": "3.0.3", "cloudpickle": "1.5.0"} 
+[2026-04-01 04:15:15,262] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,263] [23/MainThread] [DEBUG] [urllib3.connectionpool] Resetting dropped connection: dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local
+[2026-04-01 04:15:15,281] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,282] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,285] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,285] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/train-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/train-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz'
+[2026-04-01 04:15:15,285] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/train-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/train-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz
+[2026-04-01 04:15:15,288] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 983
+[2026-04-01 04:15:15,288] [23/MainThread] [INFO] [root] Reading with dtypes: None
+[2026-04-01 04:15:15,289] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Age: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,289] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Estimated Salary: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,289] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Purchased: <class 'numpy.object_'> (schema_type=bigint feature_type=NUMERIC feature_role=TARGET)
+[2026-04-01 04:15:15,289] [23/MainThread] [INFO] [root] Reading with FIXED dtypes: {'Age': <class 'numpy.float64'>, 'Estimated Salary': <class 'numpy.float64'>, 'Purchased': <class 'numpy.object_'>}
+[2026-04-01 04:15:15,292] [23/MainThread] [INFO] [root] Loaded table
+[2026-04-01 04:15:15,293] [23/MainThread] [INFO] [dataiku.doctor.utils] Coercion done
+[2026-04-01 04:15:15,293] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] DatasetSanityCheckDiagnostic.on_load_train_dataset_end() generated diagnostics: ['Training set might be too small (319 rows) for robust training']
+[2026-04-01 04:15:15,296] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] Adding diagnostic: <DoctorDiagnostic ML_DIAGNOSTICS_DATASET_SANITY_CHECKS: Training set might be too small (319 rows) for robust training>
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,296] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_load_train_dataset_end()
+[2026-04-01 04:15:15,297] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,300] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.utils.split] Loaded train df: shape=(319,3)
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.commands] Train col : Age (float64)
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.commands] Train col : Estimated Salary (float64)
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.commands] Train col : Purchased (object)
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Loading train set
+[2026-04-01 04:15:15,300] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Loading test set
+[2026-04-01 04:15:15,301] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,303] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,304] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/test-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/test-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz'
+[2026-04-01 04:15:15,304] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/test-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/splits/test-23199cc6c82e6cb350ffe00715f4266f-0.csv.gz
+[2026-04-01 04:15:15,306] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 307
+[2026-04-01 04:15:15,307] [23/MainThread] [INFO] [root] Reading with dtypes: None
+[2026-04-01 04:15:15,307] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Age: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,307] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Estimated Salary: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,307] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Purchased: <class 'numpy.object_'> (schema_type=bigint feature_type=NUMERIC feature_role=TARGET)
+[2026-04-01 04:15:15,307] [23/MainThread] [INFO] [root] Reading with FIXED dtypes: {'Age': <class 'numpy.float64'>, 'Estimated Salary': <class 'numpy.float64'>, 'Purchased': <class 'numpy.object_'>}
+[2026-04-01 04:15:15,309] [23/MainThread] [INFO] [root] Loaded table
+[2026-04-01 04:15:15,310] [23/MainThread] [INFO] [dataiku.doctor.utils] Coercion done
+[2026-04-01 04:15:15,310] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] DatasetSanityCheckDiagnostic.on_load_test_dataset_end() generated diagnostics: ['Test set might be too small (81 rows) for reliable performance estimation']
+[2026-04-01 04:15:15,312] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.diagnostics] Adding diagnostic: <DoctorDiagnostic ML_DIAGNOSTICS_DATASET_SANITY_CHECKS: Test set might be too small (81 rows) for reliable performance estimation>
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,312] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_load_test_dataset_end()
+[2026-04-01 04:15:15,313] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,315] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,316] [23/MainThread] [INFO] [dataiku.doctor.utils.split] Loaded test df: shape=(81,3)
+[2026-04-01 04:15:15,316] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Loading test set
+[2026-04-01 04:15:15,316] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Collecting statistics
+[2026-04-01 04:15:15,317] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,319] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,320] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_collector] Looking at Estimated Salary... (type=NUMERIC)
+[2026-04-01 04:15:15,320] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_collector] Checking series of type: float64 (isM8=False)
+[2026-04-01 04:15:15,321] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_collector] Looking at Purchased... (type=NUMERIC)
+[2026-04-01 04:15:15,321] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_collector] Looking at Age... (type=NUMERIC)
+[2026-04-01 04:15:15,322] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_collector] Checking series of type: float64 (isM8=False)
+[2026-04-01 04:15:15,323] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] generating interactions
+[2026-04-01 04:15:15,323] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] {'feature_selection_params': {'method': 'NONE', 'random_forest_params': {'n_trees': 30, 'depth': 10, 'n_features': 25}, 'lasso_params': {'alpha': [0.01, 0.1, 1.0, 10.0, 100.0], 'cross_validate': True}, 'pca_params': {'n_features': 25, 'variance_proportion': 0.9}, 'ica_params': {'n_components': 25, 'fun': 'logcosh'}, 'correlation_params': {'min_abs_correlation': 0.0, 'max_abs_correlation': 1.0, 'n_features': 25}, 'custom_params': {'code': '# type your code here'}}, 'preprocessingFitSampleRatio': 1.0, 'preprocessingFitSampleSeed': 1337, 'target_remapping': [{'sourceValue': '0', 'mappedValue': 0, 'sampleFreq': 257}, {'sourceValue': '1', 'mappedValue': 1, 'sampleFreq': 143}], 'skipPreprocessing': False, 'per_feature': {'Estimated Salary': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Purchased': {'generate_derivative': False, 'impute_constant_value': 0.0, 'keep_regular': False, 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'TARGET', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Age': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}}, 'reduce': {'enabled': False, 'kept_variance': 0.0}, 'feature_generation': {'pairwise_linear': {'behavior': 'DISABLED'}, 'polynomial_combinations': {'behavior': 'DISABLED'}, 'manual_interactions': {'interactions': []}, 'numericals_clustering': {'k': 0, 'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'categoricals_count_transformer': {'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'shifts': {}, 'windows': [], 'windows_rescale_numericals': False, 'windows_max_categories': 10}}
+[2026-04-01 04:15:15,323] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] No feature selection to perform
+[2026-04-01 04:15:15,323] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json'
+[2026-04-01 04:15:15,323] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json
+[2026-04-01 04:15:15,326] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 816
+[2026-04-01 04:15:15,327] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json, not found
+[2026-04-01 04:15:15,327] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json'
+[2026-04-01 04:15:15,328] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json
+[2026-04-01 04:15:15,329] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (2): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,347] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 822
+[2026-04-01 04:15:15,347] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json, not found
+[2026-04-01 04:15:15,347] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Collecting statistics
+[2026-04-01 04:15:15,348] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Preprocessing train set
+[2026-04-01 04:15:15,348] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,350] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (3): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,367] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,368] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 319
+[2026-04-01 04:15:15,368] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:RemapValueToOutput
+[2026-04-01 04:15:15,369] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,369] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {'Estimated Salary': 69670.84639498433, 'Age': 37.542319749216304}
+[2026-04-01 04:15:15,370] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,370] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,370] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:RescalingProcessor2 (Estimated Salary)
+[2026-04-01 04:15:15,370] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Estimated Salary (avg=69670.84639498433 std=34134.88039153285 shift=69670.84639498433 inv_scale=2.9295547209476956e-05 nulls=0)
+[2026-04-01 04:15:15,371] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:RescalingProcessor2 (Age)
+[2026-04-01 04:15:15,371] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Age (avg=37.542319749216304 std=10.648349841654765 shift=37.542319749216304 inv_scale=0.09391126464385574 nulls=0)
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:FlushDFBuilder(num_flagonly)
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:FlushDFBuilder(datetime_cyclical)
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:FlushDFBuilder(cat_flagpresence)
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:FlushDFBuilder(interaction)
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:RealignTarget
+[2026-04-01 04:15:15,372] [23/MainThread] [DEBUG] [dku.ml.preprocessing] Realign target series = (319,)
+[2026-04-01 04:15:15,373] [23/MainThread] [DEBUG] [dku.ml.preprocessing] After realign target: (319,)
+[2026-04-01 04:15:15,373] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:DropRowsWhereNoTarget
+[2026-04-01 04:15:15,373] [23/MainThread] [DEBUG] [dku.ml.preprocessing] Deleting 0 rows because one of ['target'] is missing or infinity
+[2026-04-01 04:15:15,373] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MF before = (319, 2)
+[2026-04-01 04:15:15,373] [23/MainThread] [DEBUG] [dku.ml.preprocessing] target before = (319,)
+[2026-04-01 04:15:15,374] [23/MainThread] [INFO] [dataiku.doctor.multiframe] MultiFrame, dropping rows: []
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] After DRWNT input_df=(319, 3)
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MF after = (319, 2)
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] target after = (319,)
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (Before feature selection)
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (319, 3) 
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(319, 2) 
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       target = <class 'pandas.core.series.Series'> ((319,))
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:EmitCurrentMFAsResult
+[2026-04-01 04:15:15,375] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 319
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] FIT/PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (At end)
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (319, 3) 
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(0, 0) 
+[2026-04-01 04:15:15,375] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       target = <class 'pandas.core.series.Series'> ((319,))
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       TRAIN = <class 'dataiku.doctor.multiframe.MultiFrame'> ((319, 2))
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       UNPROCESSED = <class 'pandas.core.frame.DataFrame'> ((319, 3))
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.modeling_parameters] train multiframe initial size: 319
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] ModelCheckDiagnostic.on_preprocess_train_dataset_end() generated diagnostics: []
+[2026-04-01 04:15:15,376] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_preprocess_train_dataset_end()
+[2026-04-01 04:15:15,376] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,379] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,380] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/collector_data.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/collector_data.json
+[2026-04-01 04:15:15,382] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fcollector_data.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,383] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/imputed.json
+[2026-04-01 04:15:15,385] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fimputed.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,386] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rescalers.json
+[2026-04-01 04:15:15,388] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Frescalers.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,389] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/preprocessing_report.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/preprocessing_report.json
+[2026-04-01 04:15:15,391] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fpreprocessing_report.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,392] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Preprocessing train set
+[2026-04-01 04:15:15,392] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Preprocessing test set
+[2026-04-01 04:15:15,395] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,397] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,398] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 81
+[2026-04-01 04:15:15,398] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RemapValueToOutput
+[2026-04-01 04:15:15,399] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,399] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {'Estimated Salary': 69670.84639498433, 'Age': 37.542319749216304}
+[2026-04-01 04:15:15,400] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,400] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,400] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Estimated Salary)
+[2026-04-01 04:15:15,400] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Estimated Salary (avg=70024.69135802469 std=34157.713370716854 shift=69670.84639498433 inv_scale=2.9295547209476956e-05 nulls=0)
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Age)
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Age (avg=38.098765432098766 std=9.85470057671922 shift=37.542319749216304 inv_scale=0.09391126464385574 nulls=0)
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(num_flagonly)
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(datetime_cyclical)
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,401] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(cat_flagpresence)
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(interaction)
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RealignTarget
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] Realign target series = (81,)
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] After realign target: (81,)
+[2026-04-01 04:15:15,402] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DropRowsWhereNoTarget
+[2026-04-01 04:15:15,403] [23/MainThread] [DEBUG] [dku.ml.preprocessing] Deleting 0 rows because one of ['target'] is missing or infinity
+[2026-04-01 04:15:15,403] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MF before = (81, 2)
+[2026-04-01 04:15:15,403] [23/MainThread] [DEBUG] [dku.ml.preprocessing] target before = (81,)
+[2026-04-01 04:15:15,403] [23/MainThread] [INFO] [dataiku.doctor.multiframe] MultiFrame, dropping rows: []
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] After DRWNT input_df=(81, 3)
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MF after = (81, 2)
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] target after = (81,)
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (Before feature selection)
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (81, 3) 
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(81, 2) 
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       target = <class 'pandas.core.series.Series'> ((81,))
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:EmitCurrentMFAsResult
+[2026-04-01 04:15:15,404] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 81
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (At end)
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (81, 3) 
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(0, 0) 
+[2026-04-01 04:15:15,404] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       target = <class 'pandas.core.series.Series'> ((81,))
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       TRAIN = <class 'dataiku.doctor.multiframe.MultiFrame'> ((81, 2))
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       UNPROCESSED = <class 'pandas.core.frame.DataFrame'> ((81, 3))
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [INFO] [dataiku.doctor.diagnostics.modeling_parameters] test multiframe initial size: 81
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] ModelCheckDiagnostic.on_preprocess_test_dataset_end() generated diagnostics: []
+[2026-04-01 04:15:15,405] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_preprocess_test_dataset_end()
+[2026-04-01 04:15:15,405] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,408] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,408] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Preprocessing test set
+[2026-04-01 04:15:15,409] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,411] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,412] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Fitting model
+[2026-04-01 04:15:15,412] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,414] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,415] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] NaN support unavailable: incompatible algorithm KNN
+[2026-04-01 04:15:15,415] [23/MainThread] [INFO] [dataiku.doctor.sparse] Algorithm KNN doesn't support sparse matrices, using NPA
+[2026-04-01 04:15:15,415] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Create CLF from params: {'algorithm': 'KNN', 'knn_grid': {'k': {'gridMode': 'EXPLICIT', 'randomMode': 'RANGE', 'limit': {'min': 1}, 'values': [5], 'range': {'min': 3, 'max': 7, 'nbValues': 3, 'scaling': 'LINEAR'}}, 'distance_weighting': False, 'algorithm': 'auto', 'p': 2, 'leaf_size': 30, 'enabled': True}, 'max_ensemble_nodes_serialized': 6000, 'metrics': {'customMetrics': [], 'evaluationMetric': 'ROC_AUC', 'classAveragingMethod': 'MACRO', 'thresholdOptimizationMetric': 'F1', 'costMatrixWeights': {'tpGain': 1.0, 'tnGain': 0.0, 'fpGain': -0.3, 'fnGain': 0.0}, 'liftPoint': 0.4, 'netUpliftPoint': 0.5, 'causalWeighting': 'NO_WEIGHTING'}, 'autoOptimizeThreshold': True, 'forcedClassifierThreshold': 0.0, 'isShiftWindowsCompatible': False, 'gridLength': 1, 'grid_search_params': {'mode': 'KFOLD', 'splitRatio': 0.8, 'shuffleIterations': 1, 'nFolds': 5, 'cvSeed': 1337, 'stratified': True, 'grouped': False, 'strategy': 'GRID', 'bayesianOptimizer': 'SCIKIT_OPTIMIZE', 'randomized': True, 'seed': 1337, 'nIter': 0, 'nIterRandom': 5, 'timeout': 0, 'nJobs': 4, 'distributed': False, 'nContainers': 4, 'foldOffset': True, 'equalDurationFolds': False}, 'pluginAlgoCustomGridSearch': False, 'computeLearningCurves': False, 'skipExpensiveReports': False, 'skipPermutationImportance': True, 'perIdentifierPermutationImportance': False, 'propensityModeling': {'enabled': True, 'calibrateProbabilities': False, 'calibrationDataRatio': 0.1}} for algorithm KNN
+[2026-04-01 04:15:15,416] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Using stratified K-Fold CV with k=5
+[2026-04-01 04:15:15,418] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/grid_search_done_py.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/grid_search_done_py.json'
+[2026-04-01 04:15:15,418] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/grid_search_done_py.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/grid_search_done_py.json
+[2026-04-01 04:15:15,421] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 861
+[2026-04-01 04:15:15,422] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/grid_search_done_py.json, not found
+[2026-04-01 04:15:15,423] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (4): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,441] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "GET /dip/api/tintercom/ml/available-container-configurations?type=KUBERNETES HTTP/1.1" 200 None
+[2026-04-01 04:15:15,441] [23/MainThread] [INFO] [dataiku.doctor.crossval.search_evaluation_monitor] The following distributed container configuration(s) are available to run this search: ['vCPU-0.5-RAM-4GiB', 'vCPU-1-RAM-8GiB', 'vCPU-2-RAM-16GiB', 'vCPU-4-RAM-32GiB']
+[2026-04-01 04:15:15,442] [23/MainThread] [WARNING] [dataiku.doctor.prediction.common] Class weights are not supported for estimator <class 'sklearn.neighbors._classification.KNeighborsClassifier'>
+[2026-04-01 04:15:15,442] [23/MainThread] [INFO] [dataiku.doctor.crossval.search_runner] Got single-point space, not performing hyperparameter search
+[2026-04-01 04:15:15,442] [23/MainThread] [INFO] [dataiku.doctor.crossval.strategies.grid_search_strategy] Running GridSearchStrategy for hyperparameters space: <dataiku.doctor.prediction.common.HyperparametersSpace object at 0x7f2495f8d130>
+[2026-04-01 04:15:15,443] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Fitting model:
+[2026-04-01 04:15:15,444] [23/MainThread] [INFO] [dataiku.doctor.prediction.common]   Model is: KNeighborsClassifier()
+[2026-04-01 04:15:15,444] [23/MainThread] [INFO] [dataiku.doctor.prediction.common]   train_X class: <class 'numpy.ndarray'>
+[2026-04-01 04:15:15,444] [23/MainThread] [INFO] [dataiku.doctor.prediction.common]   train_X shape: (319, 2)
+[2026-04-01 04:15:15,444] [23/MainThread] [INFO] [dataiku.doctor.prediction.common]   train_y shape: (319,)
+[2026-04-01 04:15:15,446] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_fit] Selected KNN Params are {'algorithm': 'auto', 'leaf_size': 30, 'metric': 'minkowski', 'metric_params': None, 'n_jobs': None, 'n_neighbors': 5, 'p': 2, 'weights': 'uniform'} 
+[2026-04-01 04:15:15,446] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_fit] Output params are {'resolved': {'algorithm': 'KNN', 'skipExpensiveReports': False, 'knn': {'k': 5, 'distance_weighting': False, 'algorithm': 'auto', 'p': 2, 'leaf_size': 30}}, 'other': {}}
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [INFO] [dataiku.doctor.prediction.scoring_base] No feature importance in classifier
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] LeakageDiagnostic.on_fitting_end() generated diagnostics: []
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] TreeOverfitDiagnostic.on_fitting_end() generated diagnostics: []
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,446] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_fitting_end()
+[2026-04-01 04:15:15,447] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,450] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,450] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Fitting model
+[2026-04-01 04:15:15,451] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Saving model
+[2026-04-01 04:15:15,451] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,454] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,566] [23/MainThread] [INFO] [dataiku.base.dku_pickle] Setting cloudpickle as the pickle dumping tool
+[2026-04-01 04:15:15,566] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/clf.pkl to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/clf.pkl
+[2026-04-01 04:15:15,570] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fclf.pkl&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,570] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/actual_params.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/actual_params.json
+[2026-04-01 04:15:15,573] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Factual_params.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,573] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Saving model
+[2026-04-01 04:15:15,573] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Scoring model
+[2026-04-01 04:15:15,574] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,576] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,576] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Intrinsic scoring
+[2026-04-01 04:15:15,576] [23/MainThread] [INFO] [dataiku.doctor.prediction.scoring_base] Computing feature importance
+[2026-04-01 04:15:15,577] [23/MainThread] [INFO] [dataiku.doctor.prediction.scoring_base] No feature importance in classifier
+[2026-04-01 04:15:15,577] [23/MainThread] [INFO] [dataiku.doctor.prediction.linear_coefficients_computation] Not computing linear coefficients because attribute `coef_` is not present
+[2026-04-01 04:15:15,577] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Extracting rescalers
+[2026-04-01 04:15:15,577] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/iperf.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/iperf.json
+[2026-04-01 04:15:15,580] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fiperf.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,580] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] NaN support unavailable: incompatible algorithm KNN
+[2026-04-01 04:15:15,580] [23/MainThread] [INFO] [dataiku.doctor.sparse] Algorithm KNN doesn't support sparse matrices, using NPA
+[2026-04-01 04:15:15,582] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Starting threshold optim
+[2026-04-01 04:15:15,585] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.000000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,586] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.025000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,588] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.050000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,590] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.075000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,591] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.100000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,593] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.125000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,595] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.150000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,596] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.175000 score 0.835821 (pred_true=38)
+[2026-04-01 04:15:15,598] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.200000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,600] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.225000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,602] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.250000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,603] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.275000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,605] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.300000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,608] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.325000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,610] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.350000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,612] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.375000 score 0.848485 (pred_true=37)
+[2026-04-01 04:15:15,616] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.400000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,618] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.425000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,620] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.450000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,623] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.475000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,625] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.500000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,627] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.525000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,629] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.550000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,632] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.575000 score 0.903226 (pred_true=33)
+[2026-04-01 04:15:15,634] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.600000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,636] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.625000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,639] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.650000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,641] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.675000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,643] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.700000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,645] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.725000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,647] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.750000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,649] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.775000 score 0.814815 (pred_true=25)
+[2026-04-01 04:15:15,651] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.800000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,653] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.825000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,655] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.850000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,657] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.875000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,659] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.900000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,660] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.925000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,662] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.950000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,664] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] AT CUT 0.975000 score 0.511628 (pred_true=14)
+[2026-04-01 04:15:15,664] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Starting optimal threshold search
+[2026-04-01 04:15:15,664] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Found threshold 0.4 
+[2026-04-01 04:15:15,664] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Selected threshold 0.4 
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] preds [0 0 0 0 0 1 1 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0
+ 0 0 1 1 0 1 0 1 0 1 0 1 1 0 1 1 1 1 1 0 1 0 0 1 0 0 1 0 0 0 0 0 0 1 0 1 1
+ 0 1 1 1 1 1 1]
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] MAPPED SHAPE 81
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] k=0 v=0
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Mask data [ True  True  True  True  True False False False  True  True  True  True
+ False  True  True  True  True False  True False  True  True  True  True
+ False  True  True  True False False  True  True  True  True  True  True
+  True  True  True False False  True False  True False  True False  True
+ False False  True False False False False False  True False  True  True
+ False  True  True False  True  True  True  True  True  True False  True
+ False False  True False False False False False False]
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] mapped pred <class 'numpy.ndarray'>
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] k=1 v=1
+[2026-04-01 04:15:15,688] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Mask data [False False False False False  True  True  True False False False False
+  True False False False False  True False  True False False False False
+  True False False False  True  True False False False False False False
+ False False False  True  True False  True False  True False  True False
+  True  True False  True  True  True  True  True False  True False False
+  True False False  True False False False False False False  True False
+  True  True False  True  True  True  True  True  True]
+[2026-04-01 04:15:15,689] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] mapped pred <class 'numpy.ndarray'>
+[2026-04-01 04:15:15,689] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] MAPPED PREDS ['0' '0' '0' '0' '0' '1' '1' '1' '0' '0' '0' '0' '1' '0' '0' '0' '0' '1'
+ '0' '1' '0' '0' '0' '0' '1' '0' '0' '0' '1' '1' '0' '0' '0' '0' '0' '0'
+ '0' '0' '0' '1' '1' '0' '1' '0' '1' '0' '1' '0' '1' '1' '0' '1' '1' '1'
+ '1' '1' '0' '1' '0' '0' '1' '0' '0' '1' '0' '0' '0' '0' '0' '0' '1' '0'
+ '1' '1' '0' '1' '1' '1' '1' '1' '1']
+[2026-04-01 04:15:15,692] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Total true rate = 29 / 81
+[2026-04-01 04:15:15,692] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Computing lift on first 32 rows
+[2026-04-01 04:15:15,692] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] True rate on considered : 32 / 27
+[2026-04-01 04:15:15,692] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] Lift = 2.356681
+[2026-04-01 04:15:15,697] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 10
+[2026-04-01 04:15:15,698] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 9
+[2026-04-01 04:15:15,699] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 8
+[2026-04-01 04:15:15,701] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 7
+[2026-04-01 04:15:15,702] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 6
+[2026-04-01 04:15:15,703] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 5
+[2026-04-01 04:15:15,704] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 4
+[2026-04-01 04:15:15,705] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 3
+[2026-04-01 04:15:15,706] [23/MainThread] [INFO] [dataiku.doctor.utils.lift_curve] Failed to qcut proba in 2
+/opt/dataiku/python/dataiku/doctor/utils/lift_curve.py:69: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  lift = self.data.groupby(['percentile_id', '__target__']).size().reset_index()
+/opt/dataiku/python/dataiku/doctor/utils/lift_curve.py:73: FutureWarning: The default value of observed=False is deprecated and will change to observed=True in a future version of pandas. Specify observed=False to silence this warning and retain the current behavior
+  lift = lift.pivot_table(values="count", columns='__target__', index="percentile_id", fill_value=0, aggfunc="sum").sort_index(ascending=False)
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Density for 0 (id 0)
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] valid_y shape = (81,)
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] CP: <class 'numpy.ndarray'> ((81,))
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Actual shape = (81,)
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] MASK is <class 'numpy.ndarray'> 
+[2026-04-01 04:15:15,724] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Class proba shape (52,)
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Density for 1 (id 1)
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] valid_y shape = (81,)
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] CP: <class 'numpy.ndarray'> ((81,))
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Actual shape = (81,)
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] MASK is <class 'numpy.ndarray'> 
+[2026-04-01 04:15:15,729] [23/MainThread] [INFO] [dataiku.doctor.prediction.classification_scoring] Class proba shape (29,)
+/opt/dataiku/python/dataiku/doctor/utils/calibration.py:59: RuntimeWarning: invalid value encountered in divide
+  freq_pos = y_true[i_start:i_end].sum() / weight
+/opt/dataiku/python/dataiku/doctor/utils/calibration.py:60: RuntimeWarning: invalid value encountered in scalar divide
+  avg_pred = y_prob[i_start:i_end].sum() / weight
+[2026-04-01 04:15:15,739] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/predicted.csv to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/predicted.csv
+[2026-04-01 04:15:15,742] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fpredicted.csv&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,744] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json
+[2026-04-01 04:15:15,746] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fperf.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,760] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/prediction_statistics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/prediction_statistics.json
+[2026-04-01 04:15:15,763] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fprediction_statistics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,763] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling DatasetSanityCheckDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,764] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] DatasetSanityCheckDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,764] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ClassifierAccuracyCheckDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] ClassifierAccuracyCheckDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling RegressionR2CheckDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] RegressionR2CheckDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling LeakageDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] LeakageDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling TreeOverfitDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling MLAssertionsDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] MLAssertionsDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling ModelCheckDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] calling AbnormalPredictionsDetectionDiagnostic.on_scoring_end()
+[2026-04-01 04:15:15,767] [23/MainThread] [DEBUG] [dataiku.doctor.diagnostics.diagnostics] AbnormalPredictionsDetectionDiagnostic.on_scoring_end() generated diagnostics: []
+[2026-04-01 04:15:15,767] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/ml_diagnostics.json
+[2026-04-01 04:15:15,770] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fml_diagnostics.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,770] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Scoring model
+[2026-04-01 04:15:15,770] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] START -  Preparing explainability
+[2026-04-01 04:15:15,771] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026-04-01 04:15:15,773] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:15,774] [23/MainThread] [INFO] [dataiku.doctor.prediction_entrypoints] Starting to compute global explanations
+[2026-04-01 04:15:15,774] [23/MainThread] [INFO] [dataiku.doctor.prediction_entrypoints] Building model handler
+[2026-04-01 04:15:15,774] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rpreprocessing_params.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rpreprocessing_params.json'
+[2026-04-01 04:15:15,774] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rpreprocessing_params.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/rpreprocessing_params.json
+[2026-04-01 04:15:15,776] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 3739
+[2026-04-01 04:15:15,777] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/rmodeling_params.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/rmodeling_params.json'
+[2026-04-01 04:15:15,777] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/rmodeling_params.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/rmodeling_params.json
+[2026-04-01 04:15:15,779] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 1737
+[2026-04-01 04:15:15,779] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/roverrides.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/roverrides.json'
+[2026-04-01 04:15:15,779] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/roverrides.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/roverrides.json
+[2026-04-01 04:15:15,781] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 21
+[2026-04-01 04:15:15,782] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/user_meta.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/user_meta.json'
+[2026-04-01 04:15:15,782] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/user_meta.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/user_meta.json
+[2026-04-01 04:15:15,784] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 200 796
+[2026-04-01 04:15:15,785] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json.gz' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json.gz'
+[2026-04-01 04:15:15,785] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json.gz into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json.gz
+[2026-04-01 04:15:15,787] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 825
+[2026-04-01 04:15:15,787] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/perf.json.gz, not found
+[2026-04-01 04:15:15,788] [23/MainThread] [INFO] [dataiku.doctor.utils.gpu_execution] Not logging `nvidia-smi`: `useGPU` is False
+[2026-04-01 04:15:15,788] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_clf_attributes.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_clf_attributes.json'
+[2026-04-01 04:15:15,788] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_clf_attributes.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_clf_attributes.json
+[2026-04-01 04:15:15,789] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (5): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,805] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 870
+[2026-04-01 04:15:15,805] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_clf_attributes.json, not found
+[2026-04-01 04:15:15,806] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_booster.bin' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_booster.bin'
+[2026-04-01 04:15:15,806] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_booster.bin into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_booster.bin
+[2026-04-01 04:15:15,807] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (6): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,823] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 846
+[2026-04-01 04:15:15,823] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/xgboost_booster.bin, not found
+[2026-04-01 04:15:15,824] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/version_info.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/version_info.json'
+[2026-04-01 04:15:15,824] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/version_info.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/version_info.json
+[2026-04-01 04:15:15,825] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (7): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,843] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 840
+[2026-04-01 04:15:15,843] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/version_info.json, not found
+[2026-04-01 04:15:15,843] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] NaN support unavailable: incompatible algorithm KNN
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] generating interactions
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] {'feature_selection_params': {'method': 'NONE', 'random_forest_params': {'n_trees': 30, 'depth': 10, 'n_features': 25}, 'lasso_params': {'alpha': [0.01, 0.1, 1.0, 10.0, 100.0], 'cross_validate': True}, 'pca_params': {'n_features': 25, 'variance_proportion': 0.9}, 'ica_params': {'n_components': 25, 'fun': 'logcosh'}, 'correlation_params': {'min_abs_correlation': 0.0, 'max_abs_correlation': 1.0, 'n_features': 25}, 'custom_params': {'code': '# type your code here'}}, 'preprocessingFitSampleRatio': 1.0, 'preprocessingFitSampleSeed': 1337, 'target_remapping': [{'sourceValue': '0', 'mappedValue': 0, 'sampleFreq': 257}, {'sourceValue': '1', 'mappedValue': 1, 'sampleFreq': 143}], 'skipPreprocessing': False, 'per_feature': {'Estimated Salary': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Purchased': {'generate_derivative': False, 'impute_constant_value': 0.0, 'keep_regular': False, 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'TARGET', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Age': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}}, 'reduce': {'enabled': False, 'kept_variance': 0.0}, 'feature_generation': {'pairwise_linear': {'behavior': 'DISABLED'}, 'polynomial_combinations': {'behavior': 'DISABLED'}, 'manual_interactions': {'interactions': []}, 'numericals_clustering': {'k': 0, 'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'categoricals_count_transformer': {'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'shifts': {}, 'windows': [], 'windows_rescale_numericals': False, 'windows_max_categories': 10}}
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] No feature selection to perform
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] generating interactions
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] {'feature_selection_params': {'method': 'NONE', 'random_forest_params': {'n_trees': 30, 'depth': 10, 'n_features': 25}, 'lasso_params': {'alpha': [0.01, 0.1, 1.0, 10.0, 100.0], 'cross_validate': True}, 'pca_params': {'n_features': 25, 'variance_proportion': 0.9}, 'ica_params': {'n_components': 25, 'fun': 'logcosh'}, 'correlation_params': {'min_abs_correlation': 0.0, 'max_abs_correlation': 1.0, 'n_features': 25}, 'custom_params': {'code': '# type your code here'}}, 'preprocessingFitSampleRatio': 1.0, 'preprocessingFitSampleSeed': 1337, 'target_remapping': [{'sourceValue': '0', 'mappedValue': 0, 'sampleFreq': 257}, {'sourceValue': '1', 'mappedValue': 1, 'sampleFreq': 143}], 'skipPreprocessing': False, 'per_feature': {'Estimated Salary': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Purchased': {'generate_derivative': False, 'impute_constant_value': 0.0, 'keep_regular': False, 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'TARGET', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}, 'Age': {'generate_derivative': False, 'numerical_handling': 'REGULAR', 'missing_handling': 'IMPUTE', 'missing_impute_with': 'MEAN', 'impute_constant_value': 0.0, 'keep_regular': False, 'rescaling': 'AVGSTD', 'monotonic': 'NONE', 'quantile_bin_nb_bins': 4, 'binarize_threshold_mode': 'MEDIAN', 'binarize_constant_threshold': 0.0, 'datetime_cyclical_periods': [], 'role': 'INPUT', 'type': 'NUMERIC', 'state': {'userModified': False, 'autoModifiedByDSS': False, 'recordedMeaning': 'LongMeaning'}, 'customHandlingCode': '', 'customProcessorWantsMatrix': False, 'sendToInput': 'main'}}, 'reduce': {'enabled': False, 'kept_variance': 0.0}, 'feature_generation': {'pairwise_linear': {'behavior': 'DISABLED'}, 'polynomial_combinations': {'behavior': 'DISABLED'}, 'manual_interactions': {'interactions': []}, 'numericals_clustering': {'k': 0, 'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'categoricals_count_transformer': {'all_features': False, 'input_features': [], 'behavior': 'DISABLED'}, 'shifts': {}, 'windows': [], 'windows_rescale_numericals': False, 'windows_max_categories': 10}}
+[2026-04-01 04:15:15,844] [23/MainThread] [INFO] [dataiku.doctor.preprocessing_handler] No feature selection to perform
+[2026-04-01 04:15:15,845] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 1
+[2026-04-01 04:15:15,845] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,845] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {'Estimated Salary': 69670.84639498433, 'Age': 37.542319749216304}
+[2026-04-01 04:15:15,846] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,846] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,846] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Estimated Salary)
+[2026-04-01 04:15:15,846] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Estimated Salary (avg=69670.84639498433 std=nan shift=69670.84639498433 inv_scale=2.9295547209476956e-05 nulls=0)
+[2026-04-01 04:15:15,847] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Age)
+[2026-04-01 04:15:15,847] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Age (avg=37.542319749216304 std=nan shift=37.542319749216304 inv_scale=0.09391126464385574 nulls=0)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(num_flagonly)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(datetime_cyclical)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(cat_flagpresence)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(interaction)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (Before feature selection)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (1, 3) 
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(1, 2) 
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:EmitCurrentMFAsResult
+[2026-04-01 04:15:15,848] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 1
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (At end)
+[2026-04-01 04:15:15,848] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (1, 3) 
+[2026-04-01 04:15:15,849] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(0, 0) 
+[2026-04-01 04:15:15,849] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,849] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       TRAIN = <class 'dataiku.doctor.multiframe.MultiFrame'> ((1, 2))
+[2026-04-01 04:15:15,849] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       UNPROCESSED = <class 'pandas.core.frame.DataFrame'> ((1, 3))
+[2026-04-01 04:15:15,849] [23/MainThread] [INFO] [dataiku.doctor.individual_explainer] Preparing explainer components: column importance, background rows and feature histograms
+[2026-04-01 04:15:15,849] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json'
+[2026-04-01 04:15:15,849] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json
+[2026-04-01 04:15:15,850] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (8): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,867] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 855
+[2026-04-01 04:15:15,867] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json, not found
+[2026-04-01 04:15:15,867] [23/MainThread] [INFO] [dataiku.doctor.individual_explainer] Loading train dataset to allow for computation of explanations.
+[2026-04-01 04:15:15,867] [23/MainThread] [INFO] [root] Reading with dtypes: None
+[2026-04-01 04:15:15,868] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Age: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,868] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Estimated Salary: <class 'numpy.float64'> (schema_type=bigint feature_type=NUMERIC feature_role=INPUT)
+[2026-04-01 04:15:15,868] [23/MainThread] [INFO] [dataiku.doctor.utils] Computed dtype for Purchased: <class 'numpy.object_'> (schema_type=bigint feature_type=NUMERIC feature_role=TARGET)
+[2026-04-01 04:15:15,868] [23/MainThread] [INFO] [root] Reading with FIXED dtypes: {'Age': <class 'numpy.float64'>, 'Estimated Salary': <class 'numpy.float64'>, 'Purchased': <class 'numpy.object_'>}
+[2026-04-01 04:15:15,870] [23/MainThread] [INFO] [root] Loaded table
+[2026-04-01 04:15:15,870] [23/MainThread] [INFO] [dataiku.doctor.utils] Coercion done
+[2026-04-01 04:15:15,870] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 319
+[2026-04-01 04:15:15,870] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,870] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {'Estimated Salary': 69670.84639498433, 'Age': 37.542319749216304}
+[2026-04-01 04:15:15,871] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,871] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,871] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Estimated Salary)
+[2026-04-01 04:15:15,871] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Estimated Salary (avg=69670.84639498433 std=34134.88039153285 shift=69670.84639498433 inv_scale=2.9295547209476956e-05 nulls=0)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:RescalingProcessor2 (Age)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing]   Rescale Age (avg=37.542319749216304 std=10.648349841654765 shift=37.542319749216304 inv_scale=0.09391126464385574 nulls=0)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(num_flagonly)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(datetime_cyclical)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(cat_flagpresence)
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:MultipleImputeMissingFromInput
+[2026-04-01 04:15:15,872] [23/MainThread] [DEBUG] [dku.ml.preprocessing] MIMIFI: Imputing with map {}
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:FlushDFBuilder(interaction)
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (Before feature selection)
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (319, 3) 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(319, 2) 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:EmitCurrentMFAsResult
+[2026-04-01 04:15:15,873] [23/MainThread] [INFO] [dataiku.doctor.multiframe] Set MF index len 319
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] PROCESS WITH Step:DumpPipelineState
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing] ********* Pipeline state (At end)
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    input_df= (319, 3) 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    current_mf=(0, 0) 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]    PPR: 
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       TRAIN = <class 'dataiku.doctor.multiframe.MultiFrame'> ((319, 2))
+[2026-04-01 04:15:15,873] [23/MainThread] [DEBUG] [dku.ml.preprocessing]       UNPROCESSED = <class 'pandas.core.frame.DataFrame'> ((319, 3))
+[2026-04-01 04:15:15,873] [23/MainThread] [INFO] [dataiku.doctor.prediction.common] NaN support unavailable: incompatible algorithm KNN
+[2026-04-01 04:15:15,873] [23/MainThread] [INFO] [dataiku.doctor.sparse] Algorithm KNN doesn't support sparse matrices, using NPA
+[2026-04-01 04:15:15,876] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json'
+[2026-04-01 04:15:15,876] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json
+[2026-04-01 04:15:15,877] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (9): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:15,894] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 855
+[2026-04-01 04:15:15,894] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json, not found
+[2026-04-01 04:15:15,894] [23/MainThread] [INFO] [dataiku.doctor.prediction.column_importance_handler] Computing feature importances
+[2026-04-01 04:15:15,991] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/feature_selection.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/feature_selection.json'
+[2026-04-01 04:15:15,992] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/feature_selection.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/feature_selection.json
+[2026-04-01 04:15:15,993] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (10): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:16,010] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 846
+[2026-04-01 04:15:16,010] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/feature_selection.json, not found
+[2026-04-01 04:15:16,011] [23/MainThread] [INFO] [dataiku.doctor.prediction.column_importance_handler] Saving column importance
+[2026-04-01 04:15:16,012] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/column_importance.json
+[2026-04-01 04:15:16,013] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (11): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:16,031] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fcolumn_importance.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:16,032] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv'
+[2026-04-01 04:15:16,032] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv
+[2026-04-01 04:15:16,034] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 846
+[2026-04-01 04:15:16,035] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv, not found
+[2026-04-01 04:15:16,035] [23/MainThread] [INFO] [dataiku.doctor.prediction.background_rows_handler] Building background rows
+[2026-04-01 04:15:16,036] [23/MainThread] [INFO] [dataiku.doctor.prediction.background_rows_handler] Background estimated bias <= 0.06011032818721063
+[2026-04-01 04:15:16,037] [23/MainThread] [INFO] [dataiku.doctor.prediction.background_rows_handler] Built background rows with shape=(319, 3)
+[2026-04-01 04:15:16,037] [23/MainThread] [INFO] [dataiku.doctor.prediction.background_rows_handler] Saving background rows with shape=(319, 3)
+[2026-04-01 04:15:16,038] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/background_rows.csv
+[2026-04-01 04:15:16,040] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (12): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:16,055] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Fbackground_rows.csv&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:16,056] [23/MainThread] [INFO] [dataiku.doctor.utils] Coercion done
+[2026-04-01 04:15:16,057] [23/MainThread] [INFO] [dataiku.base.folder_context] Fetching file from backend: source='/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json' target='/home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json'
+[2026-04-01 04:15:16,057] [23/MainThread] [INFO] [dataiku.container.file_exchange] Fetching file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json into /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json
+[2026-04-01 04:15:16,060] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/get-file HTTP/1.1" 404 867
+[2026-04-01 04:15:16,060] [23/MainThread] [WARNING] [dataiku.container.file_exchange] Could not fetch file /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json, not found
+[2026-04-01 04:15:16,060] [23/MainThread] [INFO] [dataiku.doctor.posttraining.features_distribution] Computing features distribution
+[2026-04-01 04:15:16,065] [23/MainThread] [INFO] [dataiku.doctor.posttraining.features_distribution] Saving features distribution
+[2026-04-01 04:15:16,066] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/features_distribution.json
+[2026-04-01 04:15:16,067] [23/MainThread] [DEBUG] [urllib3.connectionpool] Starting new HTTPS connection (13): dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005
+[2026-04-01 04:15:16,084] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ffeatures_distribution.json&expand=false HTTP/1.1" 200 None
+[2026-04-01 04:15:16,087] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "GET /dip/api/tintercom/ml/prediction/get-max-columns-to-explain HTTP/1.1" 200 None
+[2026-04-01 04:15:16,087] [23/MainThread] [INFO] [dataiku.doctor.prediction_entrypoints] Skipped feature importance computations due to long computation time for KNN algorithm . They can be done post-training.
+[2026-04-01 04:15:16,087] [23/MainThread] [INFO] [dataiku.doctor.utils.listener] END -  Preparing explainability
+[2026-04-01 04:15:16,088] [23/MainThread] [INFO] [root] Sending /home/dataiku/cache/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json to /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1/train_info.json
+[2026/04/01-04:15:16.091] [MRT-14260] [INFO] [dku.block.link.interaction]  - Check result for nullity exceptionIfNull=true result=not null
+[2026-04-01 04:15:16,090] [23/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=FILTERED_PATHS&path=%2Fdata%2Fdataiku%2Fdatadir%2Fanalysis-data%2FCARPURCHASEPREDICTION%2F46Eg8C6s%2FqmDIabyE%2Fsessions%2Fs2%2Fpp1%2Fm1%2Ftrain_info.json&expand=false HTTP/1.1" 200 None
+[2026/04/01-04:15:16.091] [MRT-14260] [INFO] [dku.analysis.prediction]  - Training returned ok
+[2026/04/01-04:15:16.091] [MRT-14260] [INFO] [dku.ml.versioning]  - Dumping version info {"trainedWithDSSVersion":"14.4.3","trainedWithDSSConfVersion":"14430","trainedWithDSSBackend":"PY_MEMORY","backendCompatibilityVersion":18} in /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/m1
+[2026/04/01-04:15:16.092] [MRT-14260] [INFO] [dku.ml.kernel]  - Waiting for results after job finished
+[2026/04/01-04:15:16.092] [MRT-14260] [INFO] [dku.ml.kernel]  - /data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/container_done.txt not here, still waiting
+[2026-04-01 04:15:16,091] [23/MainThread] [INFO] [dataiku.base.socket_block_link] Client closed
+Installing debugging signal handler
+[2026-04-01 04:15:16,374] [1/MainThread] [INFO] [root] Stop monitoring process 23
+[2026/04/01-04:15:17.813] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:17.813] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:17.884] [Thread-12716] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:17.885] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:17.885] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026-04-01 04:15:18,290] [1/Thread-1] [WARNING] [root] Process not yet started, or shutting down
+[2026-04-01 04:15:18,290] [1/Thread-1] [INFO] [root] Done monitoring process 23
+[2026-04-01 04:15:18,291] [1/MainThread] [INFO] [root] Containerized process exited with status 0
+[2026-04-01 04:15:18,295] [1/MainThread] [DEBUG] [urllib3.connectionpool] https://dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local:10005 "POST /dip/api/tintercom/containers/put-file?executionId=doctor-preprocessing-9nevocd&fileKind=EXECUTION_DIR&path=container_done.txt HTTP/1.1" 200 None
+Installing debugging signal handler
+[2026/04/01-04:15:18.593] [MRT-14260] [INFO] [dku.analysis.ml]  - preTrain={
+  "algorithm": "KNN",
+  "knn_grid": {
+    "k": {
+      "gridMode": "EXPLICIT",
+      "randomMode": "RANGE",
+      "limit": {
+        "min": 1
+      },
+      "values": [
+        5
+      ],
+      "range": {
+        "min": 3,
+        "max": 7,
+        "nbValues": 3,
+        "scaling": "LINEAR"
+      }
+    },
+    "distance_weighting": false,
+    "algorithm": "auto",
+    "p": 2,
+    "leaf_size": 30,
+    "enabled": true
+  },
+  "max_ensemble_nodes_serialized": 6000,
+  "metrics": {
+    "customMetrics": [],
+    "evaluationMetric": "ROC_AUC",
+    "classAveragingMethod": "MACRO",
+    "thresholdOptimizationMetric": "F1",
+    "costMatrixWeights": {
+      "tpGain": 1.0,
+      "tnGain": 0.0,
+      "fpGain": -0.3,
+      "fnGain": 0.0
+    },
+    "liftPoint": 0.4,
+    "netUpliftPoint": 0.5,
+    "causalWeighting": "NO_WEIGHTING"
+  },
+  "autoOptimizeThreshold": true,
+  "forcedClassifierThreshold": 0.0,
+  "isShiftWindowsCompatible": false,
+  "gridLength": 1,
+  "grid_search_params": {
+    "mode": "KFOLD",
+    "splitRatio": 0.8,
+    "shuffleIterations": 1,
+    "nFolds": 5,
+    "cvSeed": 1337,
+    "stratified": true,
+    "grouped": false,
+    "strategy": "GRID",
+    "bayesianOptimizer": "SCIKIT_OPTIMIZE",
+    "randomized": true,
+    "seed": 1337,
+    "nIter": 0,
+    "nIterRandom": 5,
+    "timeout": 0,
+    "nJobs": 4,
+    "distributed": false,
+    "nContainers": 4,
+    "foldOffset": true,
+    "equalDurationFolds": false
+  },
+  "pluginAlgoCustomGridSearch": false,
+  "computeLearningCurves": false,
+  "skipExpensiveReports": false,
+  "skipPermutationImportance": true,
+  "perIdentifierPermutationImportance": false,
+  "propensityModeling": {
+    "enabled": true,
+    "calibrateProbabilities": false,
+    "calibrationDataRatio": 0.1
+  }
+}
+[2026/04/01-04:15:18.594] [MRT-14260] [INFO] [dku.analysis.ml]  - amp={
+  "resolved": {
+    "algorithm": "KNN",
+    "knn": {
+      "k": 5,
+      "distance_weighting": false,
+      "algorithm": "auto",
+      "p": 2,
+      "leaf_size": 30
+    },
+    "skipExpensiveReports": false
+  },
+  "other": {}
+}
+[2026/04/01-04:15:18.595] [MRT-14260] [INFO] [dku.ml.kernel]  - Deleting pod
+[2026/04/01-04:15:18.595] [MRT-14260] [INFO] [dku.containers.kubernetes]  - Deleting Kubernetes object: ["delete","-f","/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/pod.yaml","-f","/data/dataiku/datadir/analysis-data/CARPURCHASEPREDICTION/46Eg8C6s/qmDIabyE/sessions/s2/pp1/secret.yaml"]
+[2026/04/01-04:15:22.885] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:22.885] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:22.959] [Thread-12724] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:22.960] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:22.960] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026/04/01-04:15:27.960] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:27.961] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:28.034] [Thread-12727] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:28.034] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:28.034] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026/04/01-04:15:33.035] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:33.035] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:33.109] [Thread-12730] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:33.110] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:33.110] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026/04/01-04:15:38.110] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:38.111] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:38.190] [Thread-12733] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:38.190] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:38.190] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026/04/01-04:15:43.191] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:43.191] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:43.261] [Thread-12736] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:43.262] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Running
+[2026/04/01-04:15:43.262] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - Kubernetes pod is running
+[2026/04/01-04:15:48.262] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - wait for pod to complete, getting pod status
+[2026/04/01-04:15:48.262] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Querying status on pod dataiku-exec-doctor-preprocessing-9nevocd- try number 1
+[2026/04/01-04:15:48.332] [Thread-12739] [DEBUG] [dku.utils]  - Process kubectl-get-pod done (return code 0)
+[2026/04/01-04:15:48.332] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.containers.kubernetes]  - kubectl get pod OK, out=Succeeded
+[2026/04/01-04:15:48.332] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.containers.kubernetes]  - Kubernetes pod is succeeded
+[2026/04/01-04:15:48.333] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.ml.kernel]  - K8S pod terminated, exception:null
+[2026/04/01-04:15:48.355] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.ml.kernel]  - Log handling process done with code 0
+[2026/04/01-04:15:48.355] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dku.engine]  - Schedule closing for WorkerPool
+[2026/04/01-04:15:48.356] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.remoterun.registry]  - Finished with container execution doctor-preprocessing-9nevocd
+[2026/04/01-04:15:48.356] [AsyncCloser-345] [INFO] [com.dataiku.dip.analysis.ml.distributed.workers]  - Closing worker pool pool-hmiekwvccsqfnhjq
+[2026/04/01-04:15:48.356] [AsyncCloser-345] [INFO] [com.dataiku.dip.analysis.ml.distributed.workers]  - Unregistered worker pool: pool-hmiekwvccsqfnhjq
+[2026/04/01-04:15:48.356] [AsyncCloser-345] [INFO] [dku.engine]  - Successfully closed WorkerPool
+[2026/04/01-04:15:48.356] [KNL-python-single-command-kernel-k8smonitor-14294] [INFO] [dip.tickets]  - Destroying API ticket for analysis-ml-CARPURCHASEPREDICTION-9nevOCd on behalf of janhavirewatkar27@gmail.com
+[2026/04/01-04:15:48.357] [KNL-python-single-command-kernel-k8smonitor-14294] [DEBUG] [dku.resourceusage]  - Reporting completion of CRU:{"context":{"type":"ANALYSIS_ML_TRAIN","authIdentifier":"janhavirewatkar27@gmail.com","projectKey":"CARPURCHASEPREDICTION","analysisId":"46Eg8C6s","mlTaskId":"qmDIabyE","sessionId":"s2"},"type":"SINGLE_K8S_JOB","id":"SvuyaaMgpBpOdW9R","startTime":1775016904725,"singleK8SJob":{"k8sClusterId":"__builtin__","executionId":"doctor-preprocessing-9nevocd","cpuRequest":1.0,"cpuLimit":1.0,"memoryRequestMB":8192,"memoryLimitMB":8192,"containerConfigName":"vCPU-1-RAM-8GiB"}}
+[2026/04/01-04:15:48.632] [Thread-12719] [DEBUG] [dku.utils]  - Process kubectl done (return code 0)
+[2026/04/01-04:15:48.632] [MRT-14260] [INFO] [dku.ml.kernel]  - Pod deleted
+[2026/04/01-04:15:48.633] [MRT-14260] [INFO] [dku.block.link]  - Closed socket
+[2026/04/01-04:15:48.633] [MRT-14260] [INFO] [dku.block.link]  - Closed socket
+[2026/04/01-04:15:48.633] [MRT-14260] [INFO] [dku.block.link]  - Closed serverSocket
+[2026/04/01-04:15:48.634] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.ml.python] T-qmDIabyE - [ct: 43918] Processing thread joined ...
+[2026/04/01-04:15:48.634] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.ml.python] T-qmDIabyE - [ct: 43918] Joining processing thread ...
+[2026/04/01-04:15:48.634] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.ml.python] T-qmDIabyE - [ct: 43918] Processing thread joined ...
+[2026/04/01-04:15:48.634] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis] T-qmDIabyE - [ct: 43918] Train done
+[2026/04/01-04:15:48.634] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.prediction] T-qmDIabyE - [ct: 43918] Train done
+[2026/04/01-04:15:48.637] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.analysis.trainingdetails] T-qmDIabyE - Publishing mltask-train-done reflected event
+[2026/04/01-04:15:48.638] [FT-TrainWorkThread-YNG22cSS-14259] [INFO] [dku.futures]  - [ct: 43922] Completed future execution: TrainWorkThread

@@ -1,0 +1,12 @@
+{
+    "num_columns": [
+        "Estimated Salary",
+        "Age"
+    ],
+    "num_values": [
+        69670.84639498433,
+        37.542319749216304
+    ],
+    "cat_columns": [],
+    "cat_values": []
+}

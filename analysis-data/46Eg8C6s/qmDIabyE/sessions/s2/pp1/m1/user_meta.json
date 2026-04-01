@@ -1,0 +1,48 @@
+{
+  "starred": true,
+  "clusterMetas": {},
+  "customMeta": {
+    "kv": {}
+  },
+  "tags": [],
+  "activeClassifierThreshold": 0.4,
+  "description": "",
+  "name": "K Nearest Neighbors (k\u003d5) (s2)",
+  "labels": [
+    {
+      "secret": false,
+      "key": "trainDataset:dataset-name",
+      "value": "Social_Network_Ads_Data_set"
+    },
+    {
+      "secret": false,
+      "key": "testDataset:dataset-name",
+      "value": "Social_Network_Ads_Data_set"
+    },
+    {
+      "secret": false,
+      "key": "evaluationDataset:dataset-name",
+      "value": "Social_Network_Ads_Data_set"
+    },
+    {
+      "secret": false,
+      "key": "model:algorithm",
+      "value": "KNN"
+    },
+    {
+      "secret": false,
+      "key": "model:name",
+      "value": "K Nearest Neighbors (k\u003d5) (s2)"
+    },
+    {
+      "secret": false,
+      "key": "model:date",
+      "value": "2026-04-01T04:15:16.087+0000"
+    },
+    {
+      "secret": false,
+      "key": "evaluation:date",
+      "value": "2026-04-01T04:15:16.087+0000"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "car-purchase",
+  "endpoints": [
+    {
+      "modelRef": "ZxqcSuni",
+      "useJava": false,
+      "computePropensity": false,
+      "outputExplanations": false,
+      "individualExplanationParams": {
+        "method": "ICE",
+        "nbExplanations": 3,
+        "drawInScoredSet": false,
+        "subChunkSize": 5000,
+        "shapleyBackgroundSize": 100
+      },
+      "mlFlowOutputStyle": "PARSED",
+      "testQueries": [
+        {
+          "name": "Query #1",
+          "q": {
+            "features": {
+              "Age": 34,
+              "EstimatedSalary": 40000
+            }
+          }
+        }
+      ],
+      "enrichMapping": [],
+      "healthCheckQueries": [],
+      "returnPostEnrichData": false,
+      "auditPostEnrichData": false,
+      "id": "predict",
+      "type": "STD_PREDICTION",
+      "tags": [],
+      "openAPI": {
+        "title": "predict",
+        "content": "{\n  \"paths\" : {\n    \"/predict/predict\" : {\n      \"post\" : {\n        \"summary\" : \"predict endpoint\",\n        \"description\" : \"Describe what the endpoint call does, what input it takes, what it returns ...\",\n        \"parameters\" : [ {\n          \"in\" : \"body\",\n          \"name\" : \"serviceInputPayload\",\n          \"description\" : \"The input payload for executing the real-time machine learning service.\",\n          \"required\" : true,\n          \"schema\" : {\n            \"$ref\" : \"#/definitions/predict_EndpointInput\"\n          }\n        } ],\n        \"responses\" : {\n          \"200\" : {\n            \"description\" : \"The service processed the input correctly and provided a result prediction, if applicable.\",\n            \"schema\" : {\n              \"$ref\" : \"#/definitions/predict_EndpointOutput\"\n            }\n          },\n          \"default\" : {\n            \"description\" : \"The service failed to execute due to an error.\",\n            \"schema\" : {\n              \"$ref\" : \"#/definitions/predict_ErrorResponse\"\n            }\n          }\n        }\n      }\n    }\n  },\n  \"definitions\" : {\n    \"predict_EndpointInput\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"features\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"Estimated Salary\" : {\n              \"type\" : \"integer\",\n              \"format\" : \"int32\"\n            },\n            \"Age\" : {\n              \"type\" : \"integer\",\n              \"format\" : \"int32\"\n            }\n          }\n        }\n      }\n    },\n    \"predict_EndpointOutput\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"result\" : {\n          \"type\" : \"object\",\n          \"properties\" : {\n            \"prediction\" : {\n              \"type\" : \"string\"\n            }\n          }\n        }\n      }\n    },\n    \"predict_ErrorResponse\" : {\n      \"type\" : \"object\",\n      \"properties\" : {\n        \"status_code\" : {\n          \"type\" : \"integer\",\n          \"format\" : \"int32\"\n        },\n        \"message\" : {\n          \"type\" : \"string\"\n        }\n      }\n    }\n  }\n}",
+        "description": "",
+        "enabled": false,
+        "isManual": false
+      }
+    }
+  ],
+  "authMethod": "API_KEYS",
+  "authRealm": {
+    "queryKeys": [
+      {
+        "id": "DEFAULT_KEY",
+        "key": "zvWvQQUvFAxJAgocFUrxstzBuVMuSICE",
+        "label": "Default API key",
+        "createdOn": 1775028055465,
+        "createdBy": "janhavirewatkar27@gmail.com"
+      }
+    ]
+  },
+  "deploymentMonitoring": [],
+  "typeBadges": {
+    "ML": [
+      "predict"
+    ]
+  },
+  "creationTag": {
+    "versionNumber": 0,
+    "lastModifiedBy": {
+      "login": "janhavirewatkar27@gmail.com"
+    },
+    "lastModifiedOn": 1775028055466
+  },
+  "tags": [],
+  "customFields": {},
+  "checklists": {
+    "checklists": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "modelInputNRows": 319,
+    "modelInputNCols": 2,
+    "modelInputIsSparse": false,
+    "modelInputMemory": 5104,
+    "probaAware": true
+}

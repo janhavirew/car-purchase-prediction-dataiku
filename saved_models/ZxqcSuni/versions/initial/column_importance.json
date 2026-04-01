@@ -1,0 +1,10 @@
+{
+    "columns": [
+        "Estimated Salary",
+        "Age"
+    ],
+    "importances": [
+        0.3994171722967256,
+        0.6005828277032744
+    ]
+}

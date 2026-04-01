@@ -1,0 +1,8 @@
+{
+  "columns": [
+    {"name":"Age","type":"int"},
+    {"name":"Estimated Salary","type":"int"},
+    {"name":"Purchased","type":"int"}
+  ],
+  "userModified": true
+}

@@ -1,0 +1,151 @@
+{
+  "feature_selection_params": {
+    "method": "NONE",
+    "random_forest_params": {
+      "n_trees": 30,
+      "depth": 10,
+      "n_features": 25
+    },
+    "lasso_params": {
+      "alpha": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "cross_validate": true
+    },
+    "pca_params": {
+      "n_features": 25,
+      "variance_proportion": 0.9
+    },
+    "ica_params": {
+      "n_components": 25,
+      "fun": "logcosh"
+    },
+    "correlation_params": {
+      "min_abs_correlation": 0.0,
+      "max_abs_correlation": 1.0,
+      "n_features": 25
+    },
+    "custom_params": {
+      "code": "# type your code here"
+    }
+  },
+  "preprocessingFitSampleRatio": 1.0,
+  "preprocessingFitSampleSeed": 1337,
+  "target_remapping": [
+    {
+      "sourceValue": "0",
+      "mappedValue": 0,
+      "sampleFreq": 257
+    },
+    {
+      "sourceValue": "1",
+      "mappedValue": 1,
+      "sampleFreq": 143
+    }
+  ],
+  "skipPreprocessing": false,
+  "per_feature": {
+    "Estimated Salary": {
+      "generate_derivative": false,
+      "numerical_handling": "REGULAR",
+      "missing_handling": "IMPUTE",
+      "missing_impute_with": "MEAN",
+      "impute_constant_value": 0.0,
+      "keep_regular": false,
+      "rescaling": "AVGSTD",
+      "monotonic": "NONE",
+      "quantile_bin_nb_bins": 4,
+      "binarize_threshold_mode": "MEDIAN",
+      "binarize_constant_threshold": 0.0,
+      "datetime_cyclical_periods": [],
+      "role": "INPUT",
+      "type": "NUMERIC",
+      "state": {
+        "userModified": false,
+        "autoModifiedByDSS": false,
+        "recordedMeaning": "LongMeaning"
+      },
+      "customHandlingCode": "",
+      "customProcessorWantsMatrix": false,
+      "sendToInput": "main"
+    },
+    "Purchased": {
+      "generate_derivative": false,
+      "impute_constant_value": 0.0,
+      "keep_regular": false,
+      "monotonic": "NONE",
+      "quantile_bin_nb_bins": 4,
+      "binarize_threshold_mode": "MEDIAN",
+      "binarize_constant_threshold": 0.0,
+      "datetime_cyclical_periods": [],
+      "role": "TARGET",
+      "type": "NUMERIC",
+      "state": {
+        "userModified": false,
+        "autoModifiedByDSS": false,
+        "recordedMeaning": "LongMeaning"
+      },
+      "customHandlingCode": "",
+      "customProcessorWantsMatrix": false,
+      "sendToInput": "main"
+    },
+    "Age": {
+      "generate_derivative": false,
+      "numerical_handling": "REGULAR",
+      "missing_handling": "IMPUTE",
+      "missing_impute_with": "MEAN",
+      "impute_constant_value": 0.0,
+      "keep_regular": false,
+      "rescaling": "AVGSTD",
+      "monotonic": "NONE",
+      "quantile_bin_nb_bins": 4,
+      "binarize_threshold_mode": "MEDIAN",
+      "binarize_constant_threshold": 0.0,
+      "datetime_cyclical_periods": [],
+      "role": "INPUT",
+      "type": "NUMERIC",
+      "state": {
+        "userModified": false,
+        "autoModifiedByDSS": false,
+        "recordedMeaning": "LongMeaning"
+      },
+      "customHandlingCode": "",
+      "customProcessorWantsMatrix": false,
+      "sendToInput": "main"
+    }
+  },
+  "reduce": {
+    "enabled": false,
+    "kept_variance": 0.0
+  },
+  "feature_generation": {
+    "pairwise_linear": {
+      "behavior": "DISABLED"
+    },
+    "polynomial_combinations": {
+      "behavior": "DISABLED"
+    },
+    "manual_interactions": {
+      "interactions": []
+    },
+    "numericals_clustering": {
+      "k": 0,
+      "all_features": false,
+      "input_features": [],
+      "behavior": "DISABLED"
+    },
+    "categoricals_count_transformer": {
+      "all_features": false,
+      "input_features": [],
+      "behavior": "DISABLED"
+    },
+    "shifts": {},
+    "windows": [],
+    "windows_rescale_numericals": false,
+    "windows_max_categories": 10
+  }
+}

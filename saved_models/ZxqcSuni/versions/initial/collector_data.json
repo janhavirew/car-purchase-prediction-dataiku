@@ -1,0 +1,34 @@
+{
+    "per_feature": {
+        "Estimated Salary": {
+            "stats": {
+                "min": 15000.0,
+                "average": 69670.84639498433,
+                "median": 71000.0,
+                "max": 150000.0,
+                "p99": 146820.0,
+                "std": 34134.88039153285
+            },
+            "missing_impute_with_value": 69670.84639498433
+        },
+        "Purchased": {
+            "stats": {}
+        },
+        "Age": {
+            "stats": {
+                "min": 18.0,
+                "average": 37.542319749216304,
+                "median": 37.0,
+                "max": 60.0,
+                "p99": 60.0,
+                "std": 10.648349841654765
+            },
+            "missing_impute_with_value": 37.542319749216304
+        }
+    },
+    "feature_order": [
+        "Estimated Salary",
+        "Purchased",
+        "Age"
+    ]
+}

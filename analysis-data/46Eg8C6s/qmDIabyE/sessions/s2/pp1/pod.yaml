@@ -1,0 +1,91 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dataiku-exec-doctor-preprocessing-9nevocd
+  labels: {"dataiku.com/dku-node-id":"design","dataiku.com/dku-install-id":"ruy5ykzboyfmhj2mgbsavtcy","dataiku.com/dku-container-conf":"vcpu-1-ram-8gib","dataiku.com/dku-mltask-session-id":"s2","dataiku.com/dku-execution-type":"analysis_ml_train","dataiku.com/dku-execution-id":"doctor-preprocessing-9nevocd","app.dataiku.io/plan-category":"free-trial","dataiku.com/dku-process-type":"backend","dataiku.com/dku-exec-submitter":"janhavirewatkar27-gmail.com","gis-restricted":"true","dataiku.com/dku-analysis-id":"46eg8c6s","dataiku.com/dku-mltask-id":"qmdiabye","app.dataiku.io/plan":"online-discover-usd-yearly","app.dataiku.io/dss_version":"14.4.3","dataiku.com/dku-project-key":"carpurchaseprediction"}
+  annotations: {"dataiku.com/dku-analysis-id":"46Eg8C6s","dataiku.com/dku-install-id":"rUy5YKzBOyFMhj2mGBsaVTcy","dataiku.com/dku-container-conf":"vCPU-1-RAM-8GiB","dataiku.com/dku-execution-type":"ANALYSIS_ML_TRAIN","karpenter.sh/do-not-disrupt":"true","dataiku.com/dku-project-key":"CARPURCHASEPREDICTION","dataiku.com/dku-exec-submitter":"janhavirewatkar27@gmail.com"}
+  # To add labels to pods and jobs, set a dku.kubernetes.jobs.extraLabels key
+  # To add annotations to pods and jobs, set a dku.kubernetes.jobs.extraAnnotations key
+spec:
+  restartPolicy: Never
+  # __DKU_KUBERNETES_SECURITY_CONTEXT__
+  # __DKU_KUBERNETES_INIT_CONTAINERS__
+  containers:
+  - name: c
+    image: 538701811630.dkr.ecr.us-east-1.amazonaws.com/gis-stable/dss-gis-alma9-exec-base-14.4.3:1.0.78
+    imagePullPolicy: IfNotPresent # local image
+    env:
+    - name: DKU_EXECUTION_ID
+      value: "doctor-preprocessing-9nevocd"
+    - name: DKU_BACKEND_PORT
+      value: "10005"
+    - name: DKU_BACKEND_HOST
+      value: "dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local"
+    - name: DKU_BACKEND_PROTOCOL
+      value: "https"
+    - name: DKU_BASE_PORT
+      value: "10000"
+    - name: DKU_BASE_PROTOCOL
+      value: "https"
+    - name: DKU_BASE_CERT
+      value: "b64:LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURrekNDQW51Z0F3SUJBZ0lVTysyeTBKN0MyUFN2dXpzTXM2bDdYeHRndzZ3d0RRWUpLb1pJaHZjTkFRRUwKQlFBd01URXZNQzBHQTFVRUF3d21LaTV6Y0dGalpTMHlNelEwTjJWbVpTMWthM1V1YzNaakxtTnNkWE4wWlhJdQpiRzlqWVd3d0lCY05Nall3TXpJNU1UQTBNREF6V2hnUE1qQTFNekE0TVRReE1EUXdNRE5hTURFeEx6QXRCZ05WCkJBTU1KaW91YzNCaFkyVXRNak0wTkRkbFptVXRaR3QxTG5OMll5NWpiSFZ6ZEdWeUxteHZZMkZzTUlJQklqQU4KQmdrcWhraUc5dzBCQVFFRkFBT0NBUThBTUlJQkNnS0NBUUVBd2FXcGx0MHRNeW1BZk53cUVYVkZSQWVnSHRiQwpIcnkrd001RHdmTndiS3NnRmMxMzlIcnE3bUhod3k4MTFlbVRvenoyT3MrSEJlMW8zVzBybzRuRFVSRkUzSnVjCnNUSUExMktxQ0pFaVBsa2dza0RPeXNNdWZyTEZEblhnTm1lcU5iSGVlWCsxVGdNbG5zMWozRHBHK0FLS0VKZW0KUlFvQzRpNWx0eEhOMXpHTVF3RE5JalJJd3lja2JsdjlJOVQwQ29IYXR6WXJDZlVsSWNobnBwZVlCdHdLaTQ2TApqWFQ1dXphN2k5SzZ3OWpTcGF6MGZMcUtyK1VZdndYWjdrTW5PdGNDcG1uemJ6QkFvK0RVQWpvdStrbm1vY3pNCmVNR3p5WXRldHdHeTdwWXcyaENVQnI0Yk9FSFBFOHJlVU9NOWg0UGprdDdJV3ZFUzNTRGYrK0RabFFJREFRQUIKbzRHZ01JR2RNQjBHQTFVZERnUVdCQlFNUkxHNk96TnpWY0xZUmMrQ1ZDSnY1QUFPRkRBZkJnTlZIU01FR0RBVwpnQlFNUkxHNk96TnpWY0xZUmMrQ1ZDSnY1QUFPRkRBUEJnTlZIUk1CQWY4RUJUQURBUUgvTUVvR0ExVWRFUVJECk1FR0NQMlJ6Y3kxb1pXRmtiR1Z6Y3kxdWIyUmxMVEpsWmpabVpXSmlMbk53WVdObExUSXpORFEzWldabExXUnIKZFM1emRtTXVZMngxYzNSbGNpNXNiMk5oYkRBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQU9zQllQd1VOcXNoZApMYXd1WlVobGY3M1M4NnFjZ2Jic0hURFR2LzdFdm1EcHEzbFYzUGIwVWZ1YmROOUl6azJkdVd1aEZJTWgwbk96CkhhS3BVK1JhRzliOVRPZ3hueElRZHlHMklhcGNuelM0RklDdkdJbU1Zc0tuS2U4elRDYXBDQXB1a0h2Zi9YU0kKZktJQ05hbzliYzhhaEpQODZ5VHpnbDdIcDh0YWJzNUs3Z1lOb1YyMk5PUXU3aXRONlgwalloYVVDbk85Y0I2ZQpUMXEreURJS2NKMWhyWmU2ZWZGaTFjRGdMSy9lQW51bTF6b3laS1hQZkswUnhRZXFnYng4Q0M2QXN6SU00L1ZHCml6VmRPdnIrWHVqRzIySElBeENNV21TdHJwUlpYK0FWZzUrN0xnbXBSUkpmK2FlMEhGZ0ZJbmd3Vjg3SFozbEIKa1NvRUZmYUxKdz09Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+    - name: DKU_SERVER_PORT
+      value: "10005"
+    - name: DKU_SERVER_HOST
+      value: "dss-headless-node-2ef6febb.space-23447efe-dku.svc.cluster.local"
+    - name: DKU_SERVER_PROTOCOL
+      value: "https"
+    - name: DKU_SERVER_KIND
+      value: "BACKEND"
+    - name: DKU_SERVER_CERT
+      value: "b64:LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUZjVENDQTFtZ0F3SUJBZ0lVV3h2Mk52T3k4bzUxY1F1d2d1NG5GU1hXd1Vjd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0ZERVNNQkFHQTFVRUF3d0piRzlqWVd4b2IzTjBNQjRYRFRJMk1ETXlPVEV3TkRBd01sb1hEVE0yTURNeQpOakV3TkRBd01sb3dGREVTTUJBR0ExVUVBd3dKYkc5allXeG9iM04wTUlJQ0lqQU5CZ2txaGtpRzl3MEJBUUVGCkFBT0NBZzhBTUlJQ0NnS0NBZ0VBMGhSQnFGbkNQZE54K2k0ZHpUSVhrcE1IZUIrNjFLa21FQzcwMS82QzhsZDcKeU9yT2RVLytzNmx5TVdja090aHF2cEE1d0NzMnQ2N2NmdUhWMXpKS3FzdVB0VE9pa0NVbjNlTUZ6OXUrbXZXMwpNUDNQbnBnQm9GNDMvWkMzRVdTNElMOWNwdmUzYkpKZEc4ekg1T25MWFdqTlRFTERlaEhjRFY2ZUQ0Wkc3eXVzCjdISzJFdGZGcExiSkZlUWNEUkhvMkZOTlJ1SEpudFZzSk9JZkRLZXhpWFg5WElOQnRuaGJnZDFHWURZNmpiQUEKWm05UHhQS1UvOXhadldIRjJ6b3pIQkQ3a2ZRTFN3RlRxcExHZWtsTVBzTzMvd0JCaDI3NHpTdjVtZFdBb3pEQQpEdWVQNGRSWm5LRmR3QThCemtsTFh6NEZINERNb01XUnQ5OHFRWFlCZTRUeWczZnhNckpFdjlRTm9JdWV3bEhUCnR1Qkl0STZzejNiaE9seW9YMlc0MWRJdWduc1VtQjZKQVE1UTh0T09MdjdnY2hpcHRMeEVoVFh3VUtsaXNBT2gKL1Y0NTNzc3ZZU3A2YnU0bEVwK3JpcjFTTGhGN25BOEtjRmpDT1lXZ2JLU1NUcmk0QnFia0plalZ3TWxwaE82TgpIcm9HSmVmY1dLbXh2WHU4TERZdUVjSkpXbVhzNXU3RmRHcm9abE1qUG1Od2tYUGdTUDVUTHVKNWxuMVNvemtUCkJ4NGljdkk4YkIvRWlIblI0RzNZekVPTGUvSEF3WDVFRGtmQkZheW9MOFU2Ymx4azVSaUg1MFNNSHV1cXc4VHYKWVlnUHFuZnIyNmlKRVJuVGtpMFNkRHp0ZG1oaDFuWFluR3l3cTZEUEJPaDc0OFBWTkNoUXhUVzN4QVJ5OFlNQwpBd0VBQWFPQnVqQ0J0ekNCbFFZRFZSMFJCSUdOTUlHS2dnbHNiMk5oYkdodmMzU0NNR1J6Y3kxa1pYTnBaMjR0CmFHOXpkQzF1YjJSbExUSmxaalptWldKaUxYTndZV05sTFRJek5EUTNaV1psTFdScmRZY0Vmd0FBQVljRUNnQ1YKSFlJL1pITnpMV2hsWVdSc1pYTnpMVzV2WkdVdE1tVm1ObVpsWW1JdWMzQmhZMlV0TWpNME5EZGxabVV0Wkd0MQpMbk4yWXk1amJIVnpkR1Z5TG14dlkyRnNNQjBHQTFVZERnUVdCQlFTN2xGSWt4NDNGYmhzVDIzVVFzbjhUZXFLCmhEQU5CZ2txaGtpRzl3MEJBUXNGQUFPQ0FnRUF2U2xGNko3MHV5UzJrdDFoMWpHWTllcVRydm1jTzArT0JIL1oKN2Nxck0zbEY2bE9YSXFJNDQzbEN5UVVhK29EbHkrRmVXaldrb0FpYmVDcjFEUlRrRU0rMm13OUhSMlN2allXNApWZWxZTVJXRkFnT2ZlVnFRZU4rbm5QL2xHY1dRUGFaak1tS09hS1hsZ0s3YXlDU3Z1TnpPQlZwOU1sWk4rMHpYCkJlYnNZb3duVzNpb2lUY0YvT21BSjFEa05JTkE2eVk0SXdTQ2tCL0NYbW5kNEpYSk9UcE1XT0NVVVFCbFdNdWIKeVpScVFGUHZpQ2d0anpTb28wN3pWT01CVTV0Qm10OXpzZ1pkVTJHMTVBS1gwS3plM2U5VlRmaGdTRlJySWlJcApXaXpocHNHRnZpMGRHbTFKNWwvL1d6VW0weU1EcDhVMWhFRkRuY2dONkdPRFZXRkNwK21PUnFmQ3RzSkx1U2NnCjBMSXFtcE5aNEMvNFhxNW1ieWtMdVVVZUdxZXNYa1l4OWx0Z2ZHS3F0VS9OSjFOSEJLK1hFZmRrTEhZSmJzNXQKMFc1R3ZiajlDUXlaYVZDUzl5U080SjFDOEd0enBYaFdTdkp3aXpwamJ6aHpNSC9PNDhyeStET2hXY0hDQlJ0cAoxTUVkcWFkcmZaZE9Ma0pVUFFQY0dHaVozV0RxTy9LVTR5SFEzTENUVmErY1hTbmFXenRBWmtvZkJ0T3RBT3doClBXaDdkWm0vZlBxeHJlL0krSmlSa3Q2eDViRXhSaUtRd3V5bnptbHJXLzJwRzlXU1c3aXZsaTYyOUhvNkN1K1cKQUpQWno2RXg3VVZBZ2x6SU9OZHpjRUlLeHc1V3JRVERxclY1eWREKzJPeXUzVjMrQXhmQnhmTDhBSzZEYWtzMQpaOTc1bWI4PQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
+    - name: "DKU_API_TICKET"
+      valueFrom:
+        secretKeyRef:
+          name: dkusecret-doctor-preprocessing-9nevocd
+          key: apiticket
+    - name: "DKU_EXECUTION_SECRET_ID"
+      valueFrom:
+        secretKeyRef:
+          name: dkusecret-doctor-preprocessing-9nevocd
+          key: secret_id
+          optional: true
+    - name: TMPDIR
+      value: "/tmp"
+    - name: REMOTE_WORKER_POOL_ID
+      value: "pool-hmiekwvccsqfnhjq"
+    - name: DKU_CURRENT_PROJECT_KEY
+      value: "CARPURCHASEPREDICTION"
+    - name: DKU_ENABLE_GLOBAL_EMBEDDING_CACHE
+      value: "true"
+    - name: DKU_CONTAINER_EXEC_NAME
+      value: "vCPU-1-RAM-8GiB"
+    - name: PYTHONIOENCODING
+      value: "UTF-8"
+    resources:
+      requests:
+        cpu: "1.0"
+        memory: "8192Mi"
+      limits:
+        cpu: "1.0"
+        memory: "8192Mi"
+    # __DKU_KUBERNETES_HOSTPATH_VOLUME_MOUNTS__
+    # __DKU_CONTAINER_SECURITY_CONTEXT__
+    args: ["$(DKU_EXECUTION_ID)"]
+  # __DKU_KUBERNETES_HOSTPATH_HOST_VOLUMES__
+  # __DKU_KUBERNETES_NODESELECTOR__
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: role
+            operator: In
+            values:
+            - compute-node
+  tolerations:
+  - key: gis-compute
+    operator: Equal
+    value: 'true'
+    effect: NoSchedule
+  # __DKU_KUBERNETES_IMAGE_PULL_SECRETS__
